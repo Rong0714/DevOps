@@ -5,9 +5,15 @@
   "description": "Simple login and MP3 library for learning JavaScript unit testing",
   "scripts": {
     "dev": "node app.js",
-    "test": "node --test"
+    "test": "node --test",
+    "docs-show": "start \"\" docs\\index.html",
+    "docs-gen": "documentation build logic.js app.js public/client.js --config documentation.yml -f html -o docs",
+    "docs": "npm run docs-gen && npm run docs-show"
   },
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "documentation": "^14.0.3"
   }
 }

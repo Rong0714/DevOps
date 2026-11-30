@@ -11,7 +11,7 @@ button { padding: 10px 16px; border: none; border-radius: 7px; background: #2456
 button:hover { background: #153f9f; }
 .heading { display: flex; justify-content: space-between; align-items: flex-start; }
 .hint { font-size: .9em; color: #596374; }
-#message { min-height: 1.5em; font-weight: 600; }
+#message { display: block; margin: 1em 0; min-height: 1.5em; font-weight: 600; }
 #fileList { padding-left: 20px; }
 #fileList li { margin-bottom: 20px; }
 #fileList span, audio { display: block; margin: 7px 0; }

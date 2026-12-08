@@ -67,7 +67,3 @@ The code is checked with SonarQube for IDE in Visual Studio Code. The request ha
 - `tests/server.test.js`: API integration and security test.
 - `documentation.yml`: Configuration for the generated documentation.
 - `package.json`: npm scripts (`dev`, `test`, `docs`, `docs-gen`, `docs-show`) and the documentation dependency.
-
-## Important security note
-
-**Educational demo only.** This uses a deliberately public demo account, in-memory sessions (lost when the server restarts), local storage, and basic MP3 signature checks. It is **not** ready for public deployment or untrusted users. A real application also needs account registration and management, persistent user records, HTTPS, login rate limiting, stronger media validation and further security hardening. The password is hashed with scrypt for demonstration and compared securely. You can set a different demo password through `DEMO_PASSWORD` in your environment; if you do, the sample password text in the HTML page will no longer match. The demo password is also printed in the terminal when the server starts, which is acceptable for a local demo only.
